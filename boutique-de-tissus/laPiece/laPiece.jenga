@@ -1,0 +1,22 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+
+# laPiece - Jenga Project (inclus dans le workspace via include())
+import os
+from Jenga import *
+
+with project("laPiece"):
+    consoleapp()
+    language("C++")
+    cppdialect("C++17")
+    defines(["NK_RHI_VK_ENABLED"])
+    location(".")
+    files(["src/**.cpp", "include/**.hpp"])
+    ldflags(["-Wl,--allow-multiple-definition"])
+    includedirs([os.environ["VULKAN_SDK"] + "/Include"])
+    libdirs([os.environ["VULKAN_SDK"] + "/Lib"])
+    usenkcanvas()
+    usenkrhi()
+    usenkrenderer()
+    usenkcanvas()
+    usenkxr()

@@ -1,0 +1,502 @@
+[2026-12-06 16:33:42.328] [INF] [default] [: in ] -> [nkcode] instance : aucune fenetre n'ecoute pour ? D:/cours/niveau 4/semestre1/VR-24  La boutique de tissus et ce que le visiteur regarde/VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde/boutique-de-tissus ? : une nouvelle fenetre s'ouvre
+[2026-12-06 16:33:42.350] [INF] [default] [NkFontEmbedded.cpp:20479 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 26px
+
+[2026-12-06 16:33:42.362] [INF] [default] [NkFontAtlas.cpp:790 in Build] -> [NkFontAtlas] Build():1381 glyphes rasterises, atlas 2048x2048, 2840 points non nuls
+
+[2026-12-06 16:33:42.371] [INF] [default] [NkFontEmbedded.cpp:20479 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 21px
+
+[2026-12-06 16:33:42.382] [INF] [default] [NkFontAtlas.cpp:790 in Build] -> [NkFontAtlas] Build():1381 glyphes rasterises, atlas 2048x2048, 2073 points non nuls
+
+[2026-12-06 16:33:42.396] [INF] [default] [NkFontEmbedded.cpp:20479 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 16px
+
+[2026-12-06 16:33:42.404] [INF] [default] [NkFontAtlas.cpp:790 in Build] -> [NkFontAtlas] Build():1381 glyphes rasterises, atlas 1024x1024, 1321 points non nuls
+
+[2026-12-06 16:33:42.416] [INF] [default] [NkAppFonts.h:25 in NkLoadFallbackFonts] -> [NKCode] polices de repli : C:/Users/TCHONFI/AppData/Local/Programs/NKCode/data/fonts/
+
+[2026-12-06 16:33:42.443] [WRN] [default] [NkContextFactory.cpp:46 in Create] -> [NkContextFactory][DBG] Create begin api=DirectX 11
+[2026-12-06 16:33:42.443] [INF] [default] [NkGpuPolicy.cpp:114 in ApplyPreContext] -> [NkGpuPolicy] api=DirectX 11 pref=Default vendor=Any adapterIndex=-1
+[2026-12-06 16:33:42.443] [WRN] [default] [NkContextFactory.cpp:95 in Create] -> [NkContextFactory][DBG] Context allocated ptr=0x1ec8822e788
+[2026-12-06 16:33:42.443] [WRN] [default] [NkContextFactory.cpp:97 in Create] -> [NkContextFactory][DBG] Initialize begin
+[2026-12-06 16:33:42.973] [INF] [default] [NkDX11Context.cpp:208 in CreateDeviceAndSwapchain] -> [NkDX11] D3D11CreateDevice OK with 11_1+ (chosen FL=0xB000)
+
+[2026-12-06 16:33:42.973] [INF] [default] [NkDX11Context.cpp:249 in CreateDeviceAndSwapchain] -> [NkDX11] Using adapter #0 "NVIDIA GeForce 840M" vendor=0x10DE device=0x1341
+
+[2026-12-06 16:33:42.987] [INF] [default] [NkDX11Context.cpp:276 in CreateDeviceAndSwapchain] -> [NkDX11] Device+Swapchain OK (feature level B000, VRAM 2010 MB)
+
+[2026-12-06 16:33:42.990] [INF] [default] [NkDX11Context.cpp:144 in Initialize] -> [NkDX11] Ready a?" DirectX 11 | VRAM 2010 MB
+
+[2026-12-06 16:33:42.990] [WRN] [default] [NkContextFactory.cpp:103 in Create] -> [NkContextFactory][DBG] Initialize success
+[2026-12-06 16:33:42.990] [INF] [default] [NkContextFactory.cpp:105 in Create] -> [NkContextFactory] Context created: DirectX 11
+
+[2026-12-06 16:33:42.990] [INF] [default] [NkRenderer2DFactory.cpp:39 in Create] -> [NkRenderer2DFactory] Creating 2D renderer for API: DirectX 11
+[2026-12-06 16:33:43.002] [INF] [default] [NkDX11Renderer2D.cpp:317 in Initialize] -> [NkDX11-2D] Initialized
+[2026-12-06 16:33:43.002] [INF] [default] [NkRenderer2DFactory.cpp:102 in Create] -> [NkRenderer2DFactory] 2D renderer created: DirectX 11
+[2026-12-06 16:33:43.011] [INF] [default] [NkFontEmbedded.cpp:20479 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 16px
+
+[2026-12-06 16:33:43.020] [INF] [default] [NkFontEmbedded.cpp:20479 in AddToAtlas] -> [NkFontEmbedded] Police 'DejaVuSansMono' chargee : 16px
+
+[2026-12-06 16:33:43.021] [INF] [default] [NkFontAtlas.cpp:293 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/TCHONFI/AppData/Local/Programs/NKCode/data/fonts/NotoSans-Regular.ttf(569208o)
+
+[2026-12-06 16:33:43.104] [INF] [default] [NkFontAtlas.cpp:790 in Build] -> [NkFontAtlas] Build():3535 glyphes rasterises, atlas 1024x1024, 1363 points non nuls
+
+[2026-12-06 16:33:43.153] [INF] [default] [NkFontEmbedded.cpp:20479 in AddToAtlas] -> [NkFontEmbedded] Police 'DejaVuSansMono' chargee : 15px
+
+[2026-12-06 16:33:43.198] [INF] [default] [NkFontAtlas.cpp:790 in Build] -> [NkFontAtlas] Build():2045 glyphes rasterises, atlas 1024x1024, 742 points non nuls
+
+[2026-12-06 16:33:43.244] [INF] [default] [NkFontEmbedded.cpp:20479 in AddToAtlas] -> [NkFontEmbedded] Police 'DejaVuSansMono' chargee : 15px
+
+[2026-12-06 16:33:43.297] [INF] [default] [NkFontAtlas.cpp:790 in Build] -> [NkFontAtlas] Build():2045 glyphes rasterises, atlas 1024x1024, 742 points non nuls
+
+[2026-12-06 16:33:43.315] [INF] [default] [: in ] -> [nkcode] dossier de l'executable : C:/Users/TCHONFI/AppData/Local/Programs/NKCode
+[2026-12-06 16:33:43.316] [INF] [default] [: in ] -> [nkcode] emplacement : C:\Users\TCHONFI\AppData\Local\NKCode\emplacement.cfg (deja a jour)
+[2026-12-06 16:33:43.316] [INF] [default] [: in ] -> [nkcode] Jenga EMBARQUE actif (aucun Python systeme requis)
+[2026-12-06 16:33:43.318] [INF] [default] [: in ] -> [nkcode] constructions : Jenga embarque, dans NKCode (aucun Python a installer)
+[2026-12-06 16:33:43.323] [INF] [default] [NkAppIcons.h:238 in NkChargerJeuIcones] -> [NKCode] textures (logo, icones) : C:/Users/TCHONFI/AppData/Local/Programs/NKCode/data/textures/
+
+[2026-12-06 16:33:43.335] [INF] [default] [NkAppIcons.h:252 in NkChargerJeuIcones] -> [NKCode] jeu d'icones ? actuel ? (Actuel) catalogue : C:/Users/TCHONFI/AppData/Local/Programs/NKCode/data/textures/icon/
+
+[2026-12-06 16:33:43.335] [INF] [default] [NkAppIcons.h:252 in NkChargerJeuIcones] -> [NKCode] jeu d'icones ? pastilles ? (Pastilles) integre : C:/Users/TCHONFI/AppData/Local/Programs/NKCode/data/extensions/pastilles/
+
+[2026-12-06 16:33:43.335] [INF] [default] [NkAppIcons.h:252 in NkChargerJeuIcones] -> [NKCode] jeu d'icones ? trait ? (Trait) catalogue : C:/Users/TCHONFI/AppData/Local/Programs/NKCode/data/extensions/trait/
+
+[2026-12-06 16:33:43.558] [INF] [default] [: in ] -> [nkcode] instance : j'ecoute pour ? D:/cours/niveau 4/semestre1/VR-24  La boutique de tissus et ce que le visiteur regarde/VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde/boutique-de-tissus ? sur \\.\pipe\NKCode-abe851ffa52208f5-dbb06b3997882822 (pid 21576)
+[2026-12-06 16:33:43.835] [INF] [default] [: in ] -> [term] nouveau terminal: Windows PowerShell
+[2026-12-06 16:33:43.963] [INF] [default] [NkFontEmbedded.cpp:20479 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 15px
+
+[2026-12-06 16:33:43.974] [INF] [default] [NkFontEmbedded.cpp:20479 in AddToAtlas] -> [NkFontEmbedded] Police 'DejaVuSansMono' chargee : 15px
+
+[2026-12-06 16:33:43.974] [INF] [default] [NkFontAtlas.cpp:293 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/TCHONFI/AppData/Local/Programs/NKCode/data/fonts/NotoSans-Regular.ttf(569208o)
+
+[2026-12-06 16:33:44.005] [INF] [default] [NkFontAtlas.cpp:790 in Build] -> [NkFontAtlas] Build():3535 glyphes rasterises, atlas 2048x2048, 2521 points non nuls
+
+[2026-12-06 16:33:44.341] [INF] [default] [: in ] -> [term] demarre dans: D:/cours/niveau 4/semestre1/VR-24  La boutique de tissus et ce que le visiteur regarde/VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde/boutique-de-tissus
+[2026-12-06 16:33:48.788] [INF] [default] [NkFontAtlas.cpp:293 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/TCHONFI/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-Regular.ttf(342484o)
+
+[2026-12-06 16:33:48.822] [INF] [default] [NkFontAtlas.cpp:293 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-06 16:33:48.840] [INF] [default] [NkFontAtlas.cpp:790 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 1024x1024, 1580 points non nuls
+
+[2026-12-06 16:33:48.922] [INF] [default] [NkFontEmbedded.cpp:20479 in AddToAtlas] -> [NkFontEmbedded] Police 'DejaVuSansMono' chargee : 15px
+
+[2026-12-06 16:33:48.996] [INF] [default] [NkFontAtlas.cpp:790 in Build] -> [NkFontAtlas] Build():2045 glyphes rasterises, atlas 1024x1024, 742 points non nuls
+
+[2026-12-06 16:33:51.142] [INF] [default] [: in ] -> [ac] index projet PRET: 3708 types, 119253 membres, 9705 fonctions
+[2026-12-06 16:33:52.917] [INF] [default] [: in ] -> [lsp] compile_commands.json : 1 entree(s)
+[2026-12-06 16:33:52.949] [INF] [default] [: in ] -> [lsp] clangd lance, initialize envoye (C:/Users/TCHONFI/AppData/Local/Programs/NKCode/tools/compilers/llvm-mingw/bin/clangd.exe)
+[2026-12-06 16:33:53.181] [INF] [default] [: in ] -> [lsp] clangd PRET (initialise)
+[2026-12-06 16:33:53.310] [INF] [default] [: in ] -> [jenga-embed] NKCode est lance sans console : flux standard absents a la creation de l'interpreteur : stdout stderr stdin
+[2026-12-06 16:33:53.310] [INF] [default] [: in ] -> [jenga] info (embarque) : 31 ligne(s), 1 projet(s), 8 chaine(s) de compilation
+[2026-12-06 16:34:09.455] [INF] [default] [: in ] -> [hover] 'consoleapp' L23:C10 -> (rien)
+[2026-12-06 16:34:48.268] [INF] [default] [: in ] -> [hover] 'NKCore' L68:C32 -> (rien)
+[2026-12-06 16:34:53.332] [INF] [default] [: in ] -> [hover] 'with' L28:C4 -> (rien)
+[2026-12-06 16:35:04.079] [INF] [default] [: in ] -> [hover] 'with' L28:C4 -> (rien)
+[2026-12-06 16:35:21.725] [INF] [default] [NkFontEmbedded.cpp:20479 in AddToAtlas] -> [NkFontEmbedded] Police 'DejaVuSansMono' chargee : 16px
+
+[2026-12-06 16:35:21.784] [INF] [default] [NkFontAtlas.cpp:790 in Build] -> [NkFontAtlas] Build():2045 glyphes rasterises, atlas 1024x1024, 817 points non nuls
+
+[2026-12-06 16:35:24.936] [INF] [default] [NkFontEmbedded.cpp:20479 in AddToAtlas] -> [NkFontEmbedded] Police 'DejaVuSansMono' chargee : 17px
+
+[2026-12-06 16:35:24.989] [INF] [default] [NkFontAtlas.cpp:790 in Build] -> [NkFontAtlas] Build():2045 glyphes rasterises, atlas 1024x1024, 846 points non nuls
+
+[2026-12-06 16:35:27.532] [INF] [default] [: in ] -> [hover] 'laPiece' L30:C18 -> (rien)
+[2026-12-06 16:35:32.862] [INF] [default] [: in ] -> [hover] 'laPiece' L30:C18 -> (rien)
+[2026-12-06 16:35:33.912] [INF] [default] [: in ] -> [hover] 'laPiece' L30:C18 -> (rien)
+[2026-12-06 16:35:48.239] [INF] [default] [: in ] -> [hover] 'NKCn' L30:C18 -> (rien)
+[2026-12-06 16:36:03.432] [INF] [default] [: in ] -> [hover] 'laPiece' L30:C27 -> (rien)
+[2026-12-06 16:36:05.764] [INF] [default] [: in ] -> [hover] 'jenga' L30:C28 -> (rien)
+[2026-12-06 16:36:14.474] [INF] [default] [: in ] -> [hover] 'NKCanvas' L30:C27 -> (rien)
+[2026-12-06 16:36:19.190] [INF] [default] [: in ] -> [hover] 'NKCanvas' L30:C18 -> (rien)
+[2026-12-06 16:36:32.866] [INF] [default] [: in ] -> [hover] 'laPiece' L32:C18 -> (rien)
+[2026-12-06 16:36:55.056] [INF] [default] [: in ] -> [hover] 'NkRenderer' L32:C18 -> class NkRenderer - 52 membre(s)
+[2026-12-06 16:36:57.937] [INF] [default] [: in ] -> [hover] 'laPiece' L32:C29 -> (rien)
+[2026-12-06 16:36:59.517] [INF] [default] [: in ] -> [keys] Ctrl+K
+[2026-12-06 16:37:01.549] [INF] [default] [NkEditorShell.cpp:273 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2012.82 ms : porte(s) R(saisie reservee) ; popupDepth 0 ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-06 16:37:04.067] [INF] [default] [: in ] -> [hover] 'laPiece' L32:C29 -> (rien)
+[2026-12-06 16:37:05.401] [INF] [default] [: in ] -> [hover] 'jenga' L32:C30 -> (rien)
+[2026-12-06 16:37:08.280] [INF] [default] [: in ] -> [keys] Ctrl+K
+[2026-12-06 16:37:10.385] [INF] [default] [NkEditorShell.cpp:273 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2089.82 ms : porte(s) R(saisie reservee) ; popupDepth 0 ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-06 16:37:25.173] [INF] [default] [: in ] -> [hover] 'NkRenderer' L32:C29 -> class NkRenderer - 52 membre(s)
+[2026-12-06 16:37:40.949] [INF] [default] [: in ] -> [hover] 'laPiece' L34:C18 -> (rien)
+[2026-12-06 16:38:13.735] [INF] [default] [: in ] -> [hover] 'laPiece' L34:C24 -> (rien)
+[2026-12-06 16:38:48.479] [INF] [default] [NkEditorShell.cpp:273 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2014.68 ms : porte(s) C(menu ctx shell)+R(saisie reservee) ; popupDepth 0 ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-06 16:39:02.009] [INF] [default] [: in ] -> [hover] 'with' L34:C4 -> (rien)
+[2026-12-06 16:39:19.738] [INF] [default] [: in ] -> [hover] 'with' L36:C4 -> (rien)
+[2026-12-06 16:39:21.315] [INF] [default] [: in ] -> [ui] barre H : clic (maxScrollX=0, wrap=0)
+[2026-12-06 16:39:22.150] [INF] [default] [: in ] -> [ui] barre H : clic (maxScrollX=0, wrap=0)
+[2026-12-06 16:39:23.350] [INF] [default] [: in ] -> [hover] 'pass' L37:C12 -> (rien)
+[2026-12-06 16:39:26.414] [INF] [default] [: in ] -> [hover] 'NKRHI' L36:C18 -> (rien)
+[2026-12-06 16:39:28.680] [INF] [default] [: in ] -> [hover] 'NKRHI' L36:C18 -> (rien)
+[2026-12-06 16:40:05.782] [INF] [default] [: in ] -> [hover] 'NKContainers' L69:C22 -> (rien)
+[2026-12-06 16:40:11.929] [INF] [default] [: in ] -> [hover] 'kit' L160:C28 -> ce kit
+[2026-12-06 16:41:12.780] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:41:25.418] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:41:25.542] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:41:29.267] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:41:29.283] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:41:30.732] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:41:31.981] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:41:32.798] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:41:33.714] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:41:33.730] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:41:36.413] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:41:36.429] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:41:38.061] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:41:38.095] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:41:42.209] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:41:42.226] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:41:44.942] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:41:44.959] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:41:45.875] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:41:45.892] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:41:49.390] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:41:49.406] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:41:50.989] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:41:51.006] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:41:51.523] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:41:51.539] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:41:54.961] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:41:54.973] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:41:56.986] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:41:57.003] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:41:58.435] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:41:58.486] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:42:00.534] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:42:00.551] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:42:02.150] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:42:02.167] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:42:24.156] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:42:24.174] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:42:27.388] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:42:27.421] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:42:39.852] [INF] [default] [: in ] -> [hover] 'NKWindow' L1:C10 -> (rien)
+[2026-12-06 16:43:29.261] [INF] [default] [: in ] -> [hover] 'include' L1:C1 -> (rien)
+[2026-12-06 16:43:33.308] [INF] [default] [: in ] -> [hover] 'include' L1:C1 -> (rien)
+[2026-12-06 16:44:09.288] [INF] [default] [: in ] -> [jenga] info (embarque) : 30 ligne(s), 1 projet(s), 8 chaine(s) de compilation
+[2026-12-06 16:44:10.471] [INF] [default] [: in ] -> [jenga] info (embarque) : 30 ligne(s), 1 projet(s), 8 chaine(s) de compilation
+[2026-12-06 16:45:01.478] [INF] [default] [: in ] -> [lsp] 2 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:45:01.679] [INF] [default] [: in ] -> [lsp] 22 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:45:01.696] [INF] [default] [: in ] -> [hover] '???????????????????????????????????????????????????' -> (commentaire/chaine)
+[2026-12-06 16:45:06.918] [INF] [default] [: in ] -> [hover] 'appCpuMs' L938:C77 -> float32 appCpuMs
+[2026-12-06 16:49:26.818] [INF] [default] [: in ] -> [ui] barre H : clic (maxScrollX=295, wrap=0)
+[2026-12-06 16:49:39.708] [INF] [default] [NkEditorShell.cpp:273 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2015.47 ms : porte(s) A(appModal) ; popupDepth 0 ; sources ouvertes : deroulant de la barre
+[2026-12-06 16:49:47.972] [WRN] [default] [NkEditorShell.cpp:300 in NkDetecterGel] -> [gel] LE CORPS NE REPOND PLUS : 535 image(s) (9702.15 ms) sans que rien bouge, 3 geste(s) ignore(s) -- porte(s) : A(appModal) ; popupDepth 0 ; activeId libre ; focus texte non ; drag titre non ; sources ouvertes : deroulant de la barre
+[2026-12-06 16:50:29.718] [INF] [default] [: in ] -> [hover] 'deterministes' -> (commentaire/chaine)
+[2026-12-06 16:55:50.526] [INF] [default] [: in ] -> [lsp] definition : 0 emplacement(s)
+[2026-12-06 16:55:53.340] [INF] [default] [: in ] -> [lsp] definition : 0 emplacement(s)
+[2026-12-06 16:55:53.774] [INF] [default] [: in ] -> [lsp] definition : 0 emplacement(s)
+[2026-12-06 16:55:55.056] [INF] [default] [: in ] -> [lsp] definition : 0 emplacement(s)
+[2026-12-06 16:55:55.457] [INF] [default] [: in ] -> [lsp] definition : 0 emplacement(s)
+[2026-12-06 16:55:56.875] [INF] [default] [: in ] -> [hover] 'GetSphere' L104:C30 -> NkMeshHandle GetSphere(uint32 stacks = 32, uint32 slices = 32)
+[2026-12-06 16:56:00.272] [INF] [default] [: in ] -> [hover] 'GetSphere' L104:C30 -> NkMeshHandle GetSphere(uint32 stacks = 32, uint32 slices = 32)
+[2026-12-06 16:56:25.445] [INF] [default] [: in ] -> [hover] 'NkWindow' L33:C24 -> class NkWindow - 84 membre(s)
+[2026-12-06 16:56:26.708] [INF] [default] [: in ] -> [lsp] definition : 0 emplacement(s)
+[2026-12-06 16:56:29.282] [INF] [default] [: in ] -> [hover] 'NKPlatform' L31:C10 -> (rien)
+[2026-12-06 16:56:30.410] [INF] [default] [: in ] -> [hover] 'NKPlatform' L31:C10 -> (rien)
+[2026-12-06 16:56:32.758] [INF] [default] [: in ] -> [hover] 'NKWindow' L33:C10 -> (rien)
+[2026-12-06 16:56:35.141] [INF] [default] [: in ] -> [hover] 'NKWindow' L34:C10 -> (rien)
+[2026-12-06 16:57:25.256] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\NKXR\include\NKPlatform\NkPlatformDetect.h
+[2026-12-06 16:58:18.208] [INF] [default] [: in ] -> [hover] 'include' L31:C1 -> (rien)
+[2026-12-06 16:58:23.351] [INF] [default] [: in ] -> [lsp] 21 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:58:23.450] [INF] [default] [: in ] -> [lsp] 22 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:58:32.561] [INF] [default] [: in ] -> [lsp] 2 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-06 16:58:32.646] [INF] [default] [: in ] -> [lsp] 22 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-07 06:55:11.451] [INF] [default] [: in ] -> [hover] 'include' L31:C1 -> (rien)
+[2026-12-07 10:08:47.889] [INF] [default] [: in ] -> [hover] 'backend' -> (commentaire/chaine)
+[2026-12-07 10:09:25.091] [INF] [default] [: in ] -> [hover] 'NkVulkanDevice' L41:C23 -> type NkVulkanDevice
+[2026-12-07 10:09:30.089] [INF] [default] [: in ] -> [hover] (membre inconnu) nkentseu::renderer
+[2026-12-07 10:09:30.089] [INF] [default] [: in ] -> [hover] 'renderer' L66:C26 -> nkentseu::renderer
+[2026-12-07 10:11:45.361] [INF] [default] [NkFontAtlas.cpp:293 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/TCHONFI/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-Regular.ttf(342484o)
+
+[2026-12-07 10:11:45.529] [INF] [default] [NkFontAtlas.cpp:293 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-07 10:11:45.551] [INF] [default] [NkFontAtlas.cpp:790 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 2048x2048, 2983 points non nuls
+
+[2026-12-07 10:11:46.937] [INF] [default] [NkFontAtlas.cpp:293 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/TCHONFI/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-SemiBold.ttf(343244o)
+
+[2026-12-07 10:11:47.218] [INF] [default] [NkFontAtlas.cpp:293 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-07 10:11:47.242] [INF] [default] [NkFontAtlas.cpp:790 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 2048x2048, 3112 points non nuls
+
+[2026-12-07 10:11:47.795] [INF] [default] [NkFontAtlas.cpp:293 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/TCHONFI/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-Regular.ttf(342484o)
+
+[2026-12-07 10:11:47.854] [INF] [default] [NkFontAtlas.cpp:293 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-07 10:11:47.874] [INF] [default] [NkFontAtlas.cpp:790 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 1024x1024, 1492 points non nuls
+
+[2026-12-07 10:14:51.883] [INF] [default] [: in ] -> [hover] 'NkWindowConfig' L34:C24 -> struct NkWindowConfig - 39 membre(s)
+[2026-12-07 10:14:59.495] [INF] [default] [: in ] -> [term] nouveau terminal: Windows PowerShell
+[2026-12-07 10:15:00.587] [INF] [default] [: in ] -> [term] demarre dans: D:/cours/niveau 4/semestre1/VR-24  La boutique de tissus et ce que le visiteur regarde/VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde/boutique-de-tissus
+[2026-12-07 10:16:07.374] [INF] [default] [: in ] -> [term] nouveau terminal: Windows PowerShell
+[2026-12-07 10:16:07.683] [INF] [default] [: in ] -> [term] demarre dans: D:/cours/niveau 4/semestre1/VR-24  La boutique de tissus et ce que le visiteur regarde/VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde/boutique-de-tissus
+[2026-12-07 10:16:13.933] [INF] [default] [NkEditorShell.cpp:273 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2017 ms : porte(s) A(appModal)+R(saisie reservee) ; popupDepth 0 ; sources ouvertes : selecteur de dossier
+[2026-12-07 10:17:28.951] [WRN] [default] [NkEditorShell.cpp:300 in NkDetecterGel] -> [gel] LE CORPS NE REPOND PLUS : 2073 image(s) (76886.7 ms) sans que rien bouge, 3 geste(s) ignore(s) -- porte(s) : A(appModal)+R(saisie reservee) ; popupDepth 0 ; activeId libre ; focus texte non ; drag titre non ; sources ouvertes : selecteur de dossier
+[2026-12-07 10:17:39.979] [INF] [default] [NkEditorShell.cpp:273 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2032.91 ms : porte(s) A(appModal)+R(saisie reservee) ; popupDepth 0 ; sources ouvertes : selecteur de dossier
+[2026-12-07 10:17:53.854] [WRN] [default] [NkEditorShell.cpp:300 in NkDetecterGel] -> [gel] LE CORPS NE REPOND PLUS : 610 image(s) (15892.5 ms) sans que rien bouge, 3 geste(s) ignore(s) -- porte(s) : A(appModal)+R(saisie reservee) ; popupDepth 0 ; activeId libre ; focus texte non ; drag titre non ; sources ouvertes : selecteur de dossier
+[2026-12-07 10:19:10.086] [INF] [default] [: in ] -> [term] nouveau terminal: Windows PowerShell
+[2026-12-07 10:19:10.270] [INF] [default] [: in ] -> [term] demarre dans: D:/cours/niveau 4/semestre1/VR-24  La boutique de tissus et ce que le visiteur regarde/VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde/boutique-de-tissus
+[2026-12-07 10:19:14.115] [INF] [default] [NkEditorShell.cpp:273 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2012.37 ms : porte(s) A(appModal)+R(saisie reservee) ; popupDepth 0 ; sources ouvertes : selecteur de dossier
+[2026-12-07 10:22:26.920] [INF] [default] [NkEditorShell.cpp:273 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2016.02 ms : porte(s) A(appModal)+R(saisie reservee) ; popupDepth 0 ; sources ouvertes : selecteur de dossier
+[2026-12-07 10:22:44.578] [INF] [default] [NkEditorShell.cpp:273 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2014.39 ms : porte(s) A(appModal)+R(saisie reservee) ; popupDepth 0 ; sources ouvertes : selecteur de dossier
+[2026-12-07 10:22:49.576] [WRN] [default] [NkEditorShell.cpp:300 in NkDetecterGel] -> [gel] LE CORPS NE REPOND PLUS : 351 image(s) (6997.05 ms) sans que rien bouge, 3 geste(s) ignore(s) -- porte(s) : A(appModal)+R(saisie reservee) ; popupDepth 0 ; activeId libre ; focus texte non ; drag titre non ; sources ouvertes : selecteur de dossier
+[2026-12-07 10:24:39.970] [INF] [default] [: in ] -> [jenga] info (embarque) : 30 ligne(s), 1 projet(s), 8 chaine(s) de compilation
+[2026-12-07 10:35:10.713] [INF] [default] [: in ] -> [hover] 'Release' L10:C30 -> ~ void Release()
+[2026-12-07 10:35:22.655] [INF] [default] [: in ] -> [hover] 'targetoses' L11:C4 -> (rien)
+[2026-12-07 10:35:23.457] [INF] [default] [: in ] -> [hover] 'TargetOS' L11:C16 -> (rien)
+[2026-12-07 10:35:24.457] [INF] [default] [: in ] -> [hover] 'X86_64' L12:C28 -> (rien)
+[2026-12-07 11:17:14.404] [INF] [default] [: in ] -> [hover] 'host' L15:C20 -> (rien)
+[2026-12-07 11:17:28.460] [INF] [default] [: in ] -> [hover] 'detected' L14:C30 -> (rien)
+[2026-12-07 11:17:29.208] [INF] [default] [: in ] -> [hover] 'auto' -> (mot-cle)
+[2026-12-07 11:17:32.916] [INF] [default] [: in ] -> [hover] (membre inconnu) as::Precompiled
+[2026-12-07 11:17:32.917] [INF] [default] [: in ] -> [hover] 'Precompiled' L19:C12 -> as::Precompiled(...)
+[2026-12-07 11:17:54.382] [INF] [default] [: in ] -> [hover] 'NKCanvas' L30:C27 -> (rien)
+[2026-12-07 11:17:55.964] [INF] [default] [: in ] -> [hover] 'laPiece' L28:C26 -> (rien)
+[2026-12-07 11:17:56.612] [INF] [default] [: in ] -> [hover] 'laPiece' L28:C18 -> (rien)
+[2026-12-07 11:18:47.237] [INF] [default] [: in ] -> [hover] 'dependent' L55:C25 -> fichiers dependent
+[2026-12-07 11:20:34.039] [INF] [default] [: in ] -> [hover] 'lui' L52:C60 -> avant lui
+[2026-12-07 11:20:57.633] [INF] [default] [: in ] -> [hover] 'NkPlatformDetect' L31:C21 -> (rien)
+[2026-12-07 11:21:25.166] [INF] [default] [: in ] -> [hover] 'vers' L13:C25 -> (rien)
+[2026-12-07 11:22:04.960] [INF] [default] [: in ] -> [hover] 'Nkentseu' L6:C28 -> (rien)
+[2026-12-07 11:22:10.655] [INF] [default] [: in ] -> [hover] 'workspace' L6:C17 -> du workspace
+[2026-12-07 11:22:30.447] [INF] [default] [: in ] -> [hover] 'Jenga' L10:C3 -> (rien)
+[2026-12-07 11:22:43.072] [INF] [default] [: in ] -> [hover] 'dans' L9:C13 -> le dans
+[2026-12-07 11:24:49.076] [INF] [default] [: in ] -> [hover] 'usenkxr' L22:C6 -> def usenkxr(modules=None, extra_includes=None)
+[2026-12-07 11:25:13.333] [INF] [default] [: in ] -> [hover] 'useconfig' L18:C6 -> (rien)
+[2026-12-07 11:25:52.445] [INF] [default] [: in ] -> [hover] '_Path' L37:C28 -> as _Path
+[2026-12-07 11:28:23.355] [INF] [default] [: in ] -> [hover] 'consoleapp' L23:C10 -> (rien)
+[2026-12-07 11:28:25.137] [INF] [default] [: in ] -> [hover] 'with' L30:C4 -> (rien)
+[2026-12-07 11:30:06.939] [INF] [default] [: in ] -> [hover] 'JENGA_KITS' L16:C34 -> dans JENGA_KITS
+[2026-12-07 11:30:08.735] [INF] [default] [: in ] -> [hover] 'ancien' -> (commentaire/chaine)
+[2026-12-07 11:30:13.265] [INF] [default] [: in ] -> [hover] 'plus' -> (commentaire/chaine)
+[2026-12-07 11:30:16.731] [INF] [default] [: in ] -> [hover] 'utilisateur' -> (commentaire/chaine)
+[2026-12-07 11:30:20.933] [INF] [default] [: in ] -> [hover] 'utilisateur' -> (commentaire/chaine)
+[2026-12-07 11:30:21.669] [INF] [default] [: in ] -> [hover] 'vers' L18:C24 -> (rien)
+[2026-12-07 11:30:23.639] [INF] [default] [: in ] -> [hover] 'workspace' -> (commentaire/chaine)
+[2026-12-07 11:30:25.980] [INF] [default] [: in ] -> [hover] 'Jenga' -> (commentaire/chaine)
+[2026-12-07 11:30:28.361] [INF] [default] [: in ] -> [hover] 'useconfig' L18:C6 -> (rien)
+[2026-12-07 11:30:39.820] [INF] [default] [: in ] -> [hover] 'chaque' L20:C13 -> dans chaque
+[2026-12-07 11:30:55.648] [INF] [default] [: in ] -> [hover] 'loadkit' L12:C6 -> (rien)
+[2026-12-07 11:31:05.957] [INF] [default] [: in ] -> [hover] 'nom' L12:C64 -> son nom
+[2026-12-07 11:31:12.472] [INF] [default] [: in ] -> [hover] 'Chargez' L9:C2 -> (rien)
+[2026-12-07 11:31:13.805] [INF] [default] [: in ] -> [hover] 'jenga' L9:C22 -> (rien)
+[2026-12-07 11:31:28.747] [INF] [default] [: in ] -> [hover] 'Debug' L10:C21 -> ~ NkGLContextFlags::Debug
+[2026-12-07 11:31:40.243] [INF] [default] [: in ] -> [hover] 'loadkit' L15:C10 -> (rien)
+[2026-12-07 11:31:43.325] [INF] [default] [: in ] -> [hover] 'chemin' L15:C22 -> ~ NkString chemin
+[2026-12-07 11:31:52.653] [INF] [default] [: in ] -> [hover] 'loadkit' L15:C10 -> (rien)
+[2026-12-07 11:31:56.017] [INF] [default] [: in ] -> [hover] 'loadkit' L15:C4 -> (rien)
+[2026-12-07 11:31:58.114] [INF] [default] [: in ] -> [hover] 'chemin' L15:C16 -> ~ NkString chemin
+[2026-12-07 11:32:33.180] [INF] [default] [NkEditorShell.cpp:273 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2091.71 ms : porte(s) C(menu ctx shell)+R(saisie reservee) ; popupDepth 0 ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-07 11:32:45.835] [INF] [default] [: in ] -> [hover] 'D' L15:C13 -> ~ NkGuiKey::D
+[2026-12-07 11:32:52.877] [INF] [default] [: in ] -> [ui] barre H : clic (maxScrollX=806, wrap=0)
+[2026-12-07 11:32:57.267] [INF] [default] [NkEditorShell.cpp:273 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2013.34 ms : porte(s) C(menu ctx shell)+R(saisie reservee) ; popupDepth 0 ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-07 11:32:59.784] [INF] [default] [: in ] -> [hover] 'D' L15:C13 -> ~ NkGuiKey::D
+[2026-12-07 11:33:19.192] [INF] [default] [: in ] -> [hover] 'dossier' L15:C33 -> ce dossier
+[2026-12-07 11:33:20.875] [INF] [default] [: in ] -> [hover] 'gcc' L18:C25 -> (rien)
+[2026-12-07 11:34:10.478] [INF] [default] [: in ] -> [hover] 'chemin' -> (commentaire/chaine)
+[2026-12-07 11:34:14.815] [INF] [default] [: in ] -> [hover] 'chemin' -> (commentaire/chaine)
+[2026-12-07 11:34:29.377] [INF] [default] [: in ] -> [hover] 'loadkit' L12:C6 -> (rien)
+[2026-12-07 11:34:43.418] [INF] [default] [: in ] -> [hover] 'loadkit' L18:C10 -> (rien)
+[2026-12-07 11:34:44.300] [INF] [default] [: in ] -> [hover] 'loadkit' L18:C10 -> (rien)
+[2026-12-07 11:34:47.381] [INF] [default] [: in ] -> [hover] 'loadkit' L18:C4 -> (rien)
+[2026-12-07 11:34:55.425] [INF] [default] [NkEditorShell.cpp:273 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2015.11 ms : porte(s) C(menu ctx shell)+R(saisie reservee) ; popupDepth 0 ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-07 11:36:00.345] [INF] [default] [: in ] -> [hover] 'dossier' L18:C35 -> ce dossier
+[2026-12-07 11:36:02.845] [INF] [default] [: in ] -> [hover] 'NKCanvas' L14:C13 -> (rien)
+[2026-12-07 11:36:23.802] [INF] [default] [: in ] -> [hover] 'loadkit' L12:C6 -> (rien)
+[2026-12-07 11:37:02.321] [INF] [default] [: in ] -> [hover] 'loadkit' L21:C10 -> (rien)
+[2026-12-07 11:37:03.751] [INF] [default] [: in ] -> [hover] 'loadkit' L21:C9 -> (rien)
+[2026-12-07 11:37:06.130] [INF] [default] [: in ] -> [hover] 'loadkit' L21:C4 -> (rien)
+[2026-12-07 11:37:26.951] [INF] [default] [NkEditorShell.cpp:273 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2009.86 ms : porte(s) C(menu ctx shell)+R(saisie reservee) ; popupDepth 0 ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-07 11:37:43.148] [INF] [default] [: in ] -> [hover] 'D' L21:C13 -> ~ NkGuiKey::D
+[2026-12-07 11:38:19.412] [INF] [default] [: in ] -> [hover] 'loadkit' L21:C4 -> (rien)
+[2026-12-07 11:38:40.802] [INF] [default] [: in ] -> [hover] 'loadkit' L15:C4 -> (rien)
+[2026-12-07 11:39:11.285] [INF] [default] [: in ] -> [hover] 'loadkit' L12:C6 -> (rien)
+[2026-12-07 11:39:36.588] [INF] [default] [: in ] -> [jenga] info (embarque) : 60 ligne(s), 2 projet(s), 16 chaine(s) de compilation
+[2026-12-07 11:41:16.454] [INF] [default] [NkFontAtlas.cpp:293 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/TCHONFI/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-Regular.ttf(342484o)
+
+[2026-12-07 11:41:16.550] [INF] [default] [NkFontAtlas.cpp:293 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-07 11:41:16.590] [INF] [default] [NkFontAtlas.cpp:790 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 1024x1024, 1784 points non nuls
+
+[2026-12-07 11:41:16.787] [INF] [default] [NkFontAtlas.cpp:293 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/TCHONFI/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-Regular.ttf(342484o)
+
+[2026-12-07 11:41:16.789] [INF] [default] [NkFontAtlas.cpp:293 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-07 11:41:16.809] [INF] [default] [NkFontAtlas.cpp:790 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 1024x1024, 1422 points non nuls
+
+[2026-12-07 11:41:16.887] [INF] [default] [NkFontAtlas.cpp:293 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/TCHONFI/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-SemiBold.ttf(343244o)
+
+[2026-12-07 11:41:16.889] [INF] [default] [NkFontAtlas.cpp:293 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-07 11:41:16.908] [INF] [default] [NkFontAtlas.cpp:790 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 1024x1024, 1718 points non nuls
+
+[2026-12-07 11:41:16.991] [INF] [default] [NkFontAtlas.cpp:293 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/TCHONFI/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-Bold.ttf(343972o)
+
+[2026-12-07 11:41:16.994] [INF] [default] [NkFontAtlas.cpp:293 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-07 11:41:17.014] [INF] [default] [NkFontAtlas.cpp:790 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 1024x1024, 1841 points non nuls
+
+[2026-12-07 11:41:17.038] [INF] [default] [NkFontAtlas.cpp:293 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/TCHONFI/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-Regular.ttf(342484o)
+
+[2026-12-07 11:41:17.040] [INF] [default] [NkFontAtlas.cpp:293 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-07 11:41:17.060] [INF] [default] [NkFontAtlas.cpp:790 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 1024x1024, 1253 points non nuls
+
+[2026-12-07 11:41:18.776] [INF] [default] [NkFontAtlas.cpp:293 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/TCHONFI/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-SemiBold.ttf(343244o)
+
+[2026-12-07 11:41:18.778] [INF] [default] [NkFontAtlas.cpp:293 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-07 11:41:18.802] [INF] [default] [NkFontAtlas.cpp:790 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 1024x1024, 1981 points non nuls
+
+[2026-12-07 11:42:30.535] [INF] [default] [NkFontAtlas.cpp:293 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/TCHONFI/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-SemiBold.ttf(343244o)
+
+[2026-12-07 11:42:30.536] [INF] [default] [NkFontAtlas.cpp:293 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-07 11:42:30.558] [INF] [default] [NkFontAtlas.cpp:790 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 2048x2048, 3384 points non nuls
+
+[2026-12-07 11:42:30.814] [INF] [default] [NkFontAtlas.cpp:293 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\consola.ttf(459180o)
+
+[2026-12-07 11:42:30.817] [INF] [default] [NkFontAtlas.cpp:293 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-07 11:42:30.846] [INF] [default] [NkFontAtlas.cpp:790 in Build] -> [NkFontAtlas] Build():2302 glyphes rasterises, atlas 1024x1024, 1410 points non nuls
+
+[2026-12-07 11:43:30.581] [INF] [default] [: in ] -> [hover] 'cherche' L14:C27 -> (rien)
+[2026-12-07 11:44:15.702] [INF] [default] [: in ] -> [hover] 'testing' L22:C31 -> Unitest testing
+[2026-12-07 11:45:55.917] [INF] [default] [: in ] -> [hover] 'un' -> (commentaire/chaine)
+[2026-12-07 11:47:14.798] [INF] [default] [: in ] -> [hover] 'usenkcanvas' L22:C6 -> def usenkcanvas(modules=None, extra_includes=None)
+[2026-12-07 11:47:50.312] [INF] [default] [: in ] -> [hover] 'capture' -> (commentaire/chaine)
+[2026-12-07 11:48:13.122] [INF] [default] [: in ] -> [jenga] info (embarque) : 30 ligne(s), 1 projet(s), 8 chaine(s) de compilation
+[2026-12-07 11:48:17.292] [INF] [default] [NkEditorShell.cpp:273 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2040.87 ms : porte(s) A(appModal) ; popupDepth 0 ; sources ouvertes : deroulant de la barre
+[2026-12-07 11:49:01.043] [WRN] [default] [NkEditorShell.cpp:300 in NkDetecterGel] -> [gel] LE CORPS NE REPOND PLUS : 356 image(s) (17505.6 ms) sans que rien bouge, 3 geste(s) ignore(s) -- porte(s) : A(appModal) ; popupDepth 0 ; activeId libre ; focus texte non ; drag titre non ; sources ouvertes : deroulant de la barre
+[2026-12-07 11:51:06.017] [INF] [default] [: in ] -> [hover] 'include' L32:C1 -> (rien)
+[2026-12-07 11:51:12.946] [INF] [default] [: in ] -> [lsp] 21 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-07 11:51:13.542] [INF] [default] [: in ] -> [lsp] 22 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-07 11:51:21.006] [INF] [default] [: in ] -> [lsp] 21 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-07 11:51:21.155] [INF] [default] [: in ] -> [lsp] 22 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-07 11:51:43.761] [INF] [default] [: in ] -> [lsp] 2 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-07 11:51:43.928] [INF] [default] [: in ] -> [lsp] 2 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-07 11:51:44.710] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-07 11:51:44.794] [INF] [default] [: in ] -> [lsp] 22 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-07 11:52:02.252] [INF] [default] [: in ] -> [lsp] 2 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-07 11:52:02.469] [INF] [default] [: in ] -> [lsp] 22 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-07 11:52:03.000] [INF] [default] [: in ] -> [lsp] 2 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-07 11:52:03.152] [INF] [default] [: in ] -> [lsp] 22 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-07 11:52:15.663] [INF] [default] [: in ] -> [hover] 'compose' -> (commentaire/chaine)
+[2026-12-07 11:52:38.318] [INF] [default] [: in ] -> [hover] 'const' -> (mot-cle)
+[2026-12-07 11:52:54.693] [INF] [default] [: in ] -> [hover] 'locomotion' -> (commentaire/chaine)
+[2026-12-07 11:53:12.271] [INF] [default] [: in ] -> [ui] barre H : clic (maxScrollX=215, wrap=0)
+[2026-12-07 11:53:26.596] [INF] [default] [: in ] -> [hover] 'position' -> (commentaire/chaine)
+[2026-12-07 11:55:47.076] [INF] [default] [: in ] -> [hover] 'DrawText' L62:C7 -> undef DrawText
+[2026-12-07 11:55:49.774] [INF] [default] [: in ] -> [hover] 'DrawText' L62:C7 -> undef DrawText
+[2026-12-07 11:56:12.446] [INF] [default] [: in ] -> [hover] 'horloge' -> (commentaire/chaine)
+[2026-12-07 11:56:15.744] [INF] [default] [: in ] -> [hover] 'horloge' -> (commentaire/chaine)
+[2026-12-07 12:00:22.976] [INF] [default] [: in ] -> [hover] 'configurations' L10:C4 -> (rien)
+[2026-12-07 12:35:52.809] [INF] [default] [: in ] -> [hover] 'kit' L17:C46 -> le kit
+[2026-12-07 12:36:33.853] [INF] [default] [: in ] -> [hover] 'puis' -> (commentaire/chaine)
+[2026-12-07 12:36:34.570] [INF] [default] [: in ] -> [hover] 'chaque' L20:C13 -> dans chaque
+[2026-12-07 12:36:55.894] [INF] [default] [: in ] -> [hover] 'usenkcanvas' L22:C6 -> def usenkcanvas(modules=None, extra_includes=None)
+[2026-12-07 12:37:16.811] [INF] [default] [: in ] -> [jenga] info (embarque) : 30 ligne(s), 1 projet(s), 8 chaine(s) de compilation
+[2026-12-07 12:37:18.382] [INF] [default] [: in ] -> [lsp] drapeaux de compilation changes : clangd redemarre
+[2026-12-07 12:37:18.383] [INF] [default] [: in ] -> [lsp] compile_commands.json : 1 entree(s)
+[2026-12-07 12:37:18.607] [INF] [default] [: in ] -> [lsp] clangd lance, initialize envoye (C:/Users/TCHONFI/AppData/Local/Programs/NKCode/tools/compilers/llvm-mingw/bin/clangd.exe)
+[2026-12-07 12:37:19.047] [INF] [default] [: in ] -> [lsp] clangd PRET (initialise)
+[2026-12-07 12:37:24.379] [INF] [default] [: in ] -> [hover] 'dans' L20:C8 -> le dans
+[2026-12-07 12:37:26.277] [INF] [default] [: in ] -> [hover] 'fondamental' L25:C20 -> plus fondamental
+[2026-12-07 12:37:34.643] [INF] [default] [: in ] -> [hover] 'useconfig' L18:C6 -> (rien)
+[2026-12-07 12:38:04.480] [INF] [default] [: in ] -> [jenga] info (embarque) : 29 ligne(s), 0 projet(s), 8 chaine(s) de compilation
+[2026-12-07 12:38:05.495] [INF] [default] [: in ] -> [hover] 'loadkit' L16:C4 -> (rien)
+[2026-12-07 12:38:07.858] [INF] [default] [: in ] -> [hover] 'loadkit' L16:C4 -> (rien)
+[2026-12-07 12:38:16.690] [INF] [default] [: in ] -> [hover] 'loadkit' L17:C4 -> (rien)
+[2026-12-07 12:38:21.037] [INF] [default] [: in ] -> [hover] 'loadkit' L17:C4 -> (rien)
+[2026-12-07 12:38:22.519] [INF] [default] [: in ] -> [hover] 'loadkit' L16:C4 -> (rien)
+[2026-12-07 12:38:23.819] [INF] [default] [: in ] -> [hover] 'loadkit' L17:C4 -> (rien)
+[2026-12-07 12:38:25.600] [INF] [default] [: in ] -> [hover] 'loadkit' L18:C4 -> (rien)
+[2026-12-07 12:38:27.597] [INF] [default] [: in ] -> [hover] 'loadkit' L19:C4 -> (rien)
+[2026-12-07 12:38:29.987] [INF] [default] [: in ] -> [jenga] info (embarque) : 29 ligne(s), 0 projet(s), 8 chaine(s) de compilation
+[2026-12-07 12:38:30.578] [INF] [default] [: in ] -> [jenga] info (embarque) : 29 ligne(s), 0 projet(s), 8 chaine(s) de compilation
+[2026-12-07 12:39:49.976] [INF] [default] [: in ] -> [lsp] 22 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-07 12:39:50.227] [INF] [default] [: in ] -> [hover] 'NkOffscreenTarget' L48:C37 -> class NkOffscreenTarget - 24 membre(s)
+[2026-12-07 12:41:36.076] [INF] [default] [: in ] -> [hover] 'NKCanvas' L14:C27 -> (rien)
+[2026-12-07 12:41:40.088] [INF] [default] [: in ] -> [hover] 'vers' L14:C22 -> (rien)
+[2026-12-07 12:41:42.936] [INF] [default] [: in ] -> [hover] 'chemin' L14:C15 -> ~ NkString chemin
+[2026-12-07 12:41:51.777] [INF] [default] [: in ] -> [jenga] info (embarque) : 30 ligne(s), 1 projet(s), 8 chaine(s) de compilation
+[2026-12-07 12:41:52.595] [INF] [default] [: in ] -> [jenga] info (embarque) : 30 ligne(s), 1 projet(s), 8 chaine(s) de compilation
+[2026-12-07 12:42:13.209] [INF] [default] [: in ] -> [hover] 'Materials' L46:C21 -> (rien)
+[2026-12-07 12:42:14.134] [INF] [default] [: in ] -> [hover] 'NkDeviceFactory' L40:C21 -> class NkDeviceFactory - 8 membre(s)
+[2026-12-07 12:43:07.265] [INF] [default] [: in ] -> [hover] 'loadkit' L12:C6 -> (rien)
+[2026-12-07 12:43:09.336] [INF] [default] [: in ] -> [hover] 'usenkrhi' L22:C6 -> def usenkrhi(modules=None, extra_includes=None)
+[2026-12-07 12:43:29.080] [INF] [default] [: in ] -> [jenga] info (embarque) : 29 ligne(s), 0 projet(s), 8 chaine(s) de compilation
+[2026-12-07 12:43:35.567] [INF] [default] [: in ] -> [hover] 'useconfig' L18:C6 -> (rien)
+[2026-12-07 12:43:52.138] [INF] [default] [: in ] -> [hover] 'NKRHI' L15:C27 -> (rien)
+[2026-12-07 12:43:54.097] [INF] [default] [: in ] -> [hover] 'vers' L15:C22 -> (rien)
+[2026-12-07 12:43:56.750] [INF] [default] [: in ] -> [hover] 'chemin' L15:C15 -> ~ NkString chemin
+[2026-12-07 12:44:05.710] [INF] [default] [: in ] -> [jenga] info (embarque) : 60 ligne(s), 2 projet(s), 16 chaine(s) de compilation
+[2026-12-07 12:44:08.930] [INF] [default] [: in ] -> [lsp] drapeaux de compilation changes : clangd redemarre
+[2026-12-07 12:44:08.957] [INF] [default] [: in ] -> [lsp] compile_commands.json : 1 entree(s)
+[2026-12-07 12:44:09.053] [INF] [default] [: in ] -> [lsp] clangd lance, initialize envoye (C:/Users/TCHONFI/AppData/Local/Programs/NKCode/tools/compilers/llvm-mingw/bin/clangd.exe)
+[2026-12-07 12:44:09.914] [INF] [default] [: in ] -> [lsp] clangd PRET (initialise)
+[2026-12-07 12:44:42.844] [INF] [default] [: in ] -> [lsp] 22 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-07 12:45:01.938] [INF] [default] [: in ] -> [hover] 'usenkrenderer' L22:C6 -> def usenkrenderer(modules=None, extra_includes=None)
+[2026-12-07 12:45:22.254] [INF] [default] [: in ] -> [jenga] info (embarque) : 29 ligne(s), 0 projet(s), 8 chaine(s) de compilation
+[2026-12-07 12:45:28.144] [INF] [default] [: in ] -> [hover] 'useconfig' L18:C6 -> (rien)
+[2026-12-07 12:45:37.553] [INF] [default] [: in ] -> [hover] 'NKRenderer' L16:C27 -> (rien)
+[2026-12-07 12:45:42.765] [INF] [default] [: in ] -> [hover] 'chemin' L16:C15 -> ~ NkString chemin
+[2026-12-07 12:45:47.562] [INF] [default] [: in ] -> [jenga] info (embarque) : 60 ligne(s), 2 projet(s), 16 chaine(s) de compilation
+[2026-12-07 12:45:50.230] [INF] [default] [: in ] -> [lsp] drapeaux de compilation changes : clangd redemarre
+[2026-12-07 12:45:50.232] [INF] [default] [: in ] -> [lsp] compile_commands.json : 1 entree(s)
+[2026-12-07 12:45:50.387] [INF] [default] [: in ] -> [lsp] clangd lance, initialize envoye (C:/Users/TCHONFI/AppData/Local/Programs/NKCode/tools/compilers/llvm-mingw/bin/clangd.exe)
+[2026-12-07 12:45:50.493] [INF] [default] [: in ] -> [lsp] clangd PRET (initialise)
+[2026-12-07 12:46:03.439] [INF] [default] [: in ] -> [hover] 'usenkcanvas' L22:C6 -> def usenkcanvas(modules=None, extra_includes=None)
+[2026-12-07 12:46:16.302] [INF] [default] [: in ] -> [hover] 'usenkcanvas' L17:C4 -> (rien)
+[2026-12-07 12:46:33.624] [INF] [default] [: in ] -> [hover] 'chemin' L17:C15 -> ~ NkString chemin
+[2026-12-07 12:46:38.903] [INF] [default] [: in ] -> [jenga] info (embarque) : 30 ligne(s), 1 projet(s), 8 chaine(s) de compilation
+[2026-12-07 12:46:39.603] [INF] [default] [: in ] -> [jenga] info (embarque) : 30 ligne(s), 1 projet(s), 8 chaine(s) de compilation
+[2026-12-07 12:46:52.533] [INF] [default] [: in ] -> [lsp] 21 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-07 12:47:13.437] [INF] [default] [: in ] -> [hover] 'usenkxr' L22:C6 -> def usenkxr(modules=None, extra_includes=None)
+[2026-12-07 12:47:26.583] [INF] [default] [: in ] -> [hover] 'useconfig' L18:C6 -> (rien)
+[2026-12-07 12:47:42.059] [INF] [default] [: in ] -> [hover] 'chemin' L18:C15 -> ~ NkString chemin
+[2026-12-07 12:47:47.144] [INF] [default] [: in ] -> [jenga] info (embarque) : 30 ligne(s), 1 projet(s), 8 chaine(s) de compilation
+[2026-12-07 12:47:48.091] [INF] [default] [: in ] -> [jenga] info (embarque) : 30 ligne(s), 1 projet(s), 8 chaine(s) de compilation
+[2026-12-07 12:47:53.835] [INF] [default] [: in ] -> [jenga] info (embarque) : 30 ligne(s), 1 projet(s), 8 chaine(s) de compilation
+[2026-12-07 12:47:57.421] [INF] [default] [: in ] -> [lsp] drapeaux de compilation changes : clangd redemarre
+[2026-12-07 12:47:57.422] [INF] [default] [: in ] -> [lsp] compile_commands.json : 1 entree(s)
+[2026-12-07 12:47:57.559] [INF] [default] [: in ] -> [lsp] clangd lance, initialize envoye (C:/Users/TCHONFI/AppData/Local/Programs/NKCode/tools/compilers/llvm-mingw/bin/clangd.exe)
+[2026-12-07 12:47:58.095] [INF] [default] [: in ] -> [lsp] clangd PRET (initialise)
+[2026-12-07 12:48:10.527] [INF] [default] [: in ] -> [lsp] 9 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-07 12:48:10.576] [INF] [default] [: in ] -> [hover] 'selectionner' -> (commentaire/chaine)
+[2026-12-07 12:51:41.564] [INF] [default] [: in ] -> [lsp] 9 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-07 12:51:42.697] [INF] [default] [: in ] -> [ac] heuristique: 0 membres (index projet: pret)
+[2026-12-07 12:51:42.751] [INF] [default] [: in ] -> [ac] clangd interroge
+[2026-12-07 12:51:43.383] [INF] [default] [: in ] -> [lsp] completion : 0 proposition(s)
+[2026-12-07 12:51:43.383] [INF] [default] [: in ] -> [ac] clangd: 0 membres -> heuristique conservee
+[2026-12-07 12:51:43.619] [INF] [default] [: in ] -> [lsp] 10 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-07 12:51:56.965] [INF] [default] [: in ] -> [lsp] 9 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-07 12:51:58.252] [INF] [default] [: in ] -> [ac] heuristique: 0 membres (index projet: pret)
+[2026-12-07 12:51:58.253] [INF] [default] [: in ] -> [ac] clangd interroge
+[2026-12-07 12:51:58.929] [INF] [default] [: in ] -> [lsp] completion : 90 proposition(s)
+[2026-12-07 12:51:58.930] [INF] [default] [: in ] -> [ac] clangd: 88 membres
+[2026-12-07 12:51:59.159] [INF] [default] [: in ] -> [lsp] 9 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-07 12:53:16.474] [INF] [default] [: in ] -> [ui] barre H : clic (maxScrollX=415, wrap=0)
+[2026-12-07 13:30:17.111] [INF] [default] [: in ] -> [lsp] 9 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-07 13:34:25.087] [INF] [default] [: in ] -> [lsp] 9 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-07 14:31:51.920] [INF] [default] [: in ] -> [term] nouveau terminal: Windows PowerShell
+[2026-12-07 14:31:52.163] [INF] [default] [: in ] -> [term] demarre dans: D:/cours/niveau 4/semestre1/VR-24  La boutique de tissus et ce que le visiteur regarde/VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde/boutique-de-tissus
+[2026-12-07 14:32:15.750] [INF] [default] [NkEditorShell.cpp:273 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2013.49 ms : porte(s) A(appModal)+R(saisie reservee) ; popupDepth 0 ; sources ouvertes : selecteur de dossier
+[2026-12-07 14:37:03.957] [INF] [default] [: in ] -> [lsp] 9 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-07 14:38:08.317] [INF] [default] [: in ] -> [lsp] 9 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-07 14:38:25.953] [INF] [default] [: in ] -> [lsp] 9 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-07 14:39:09.973] [INF] [default] [: in ] -> [lsp] 9 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-07 14:42:32.273] [INF] [default] [: in ] -> [lsp] 9 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-07 14:46:41.605] [INF] [default] [NkEditorShell.cpp:273 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2013.9 ms : porte(s) A(appModal) ; popupDepth 0 ; sources ouvertes : deroulant de la barre
+[2026-12-07 14:49:18.708] [INF] [default] [: in ] -> [lsp] 9 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-07 14:49:20.418] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-07 14:49:30.791] [INF] [default] [: in ] -> [lsp] 1 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-07 14:49:41.117] [INF] [default] [: in ] -> [lsp] 10 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-07 14:49:52.085] [INF] [default] [: in ] -> [lsp] 9 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-07 14:49:54.281] [INF] [default] [: in ] -> [lsp] 9 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-07 14:50:34.732] [INF] [default] [: in ] -> [lsp] 9 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-07 14:50:56.279] [INF] [default] [: in ] -> [lsp] 9 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-07 16:59:13.049] [INF] [default] [NkEditorShell.cpp:228 in NkGelBilanSession] -> [gel] NKCode - IDE (Jenga) : 5 episode(s) signale(s) ; pire masquage continu de la session 3725 image(s) (90003.6 ms), porte(s) A(appModal)+R(saisie reservee)
+[2026-12-07 16:59:13.174] [INF] [default] [NkEditorShell.cpp:1384 in Run] -> [entree] NKCode - IDE (Jenga) : 15 transition(s) de bouton arrivee(s) entre deux images et rendue(s) a l'image suivante (aucune perdue)
+[2026-12-07 16:59:13.174] [INF] [default] [NkEditorShell.cpp:1391 in Run] -> [repos] NKCode - IDE (Jenga) : 2302328 image(s) a pleine cadence, 277159 image(s) de repos en 87929.7 s
+[2026-12-07 16:59:21.671] [INF] [default] [NkDX11Renderer2D.cpp:520 in Shutdown] -> [NkDX11-2D] Shutdown
+[2026-12-07 16:59:22.585] [INF] [default] [NkDX11Context.cpp:415 in Shutdown] -> [NkDX11] Shutdown OK
+

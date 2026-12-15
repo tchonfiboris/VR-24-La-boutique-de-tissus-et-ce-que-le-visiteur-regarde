@@ -1,0 +1,58 @@
+$ jenga build --target laPiece --config Debug --platform Windows-x86_64 --jenga-file "D:/cours/niveau 4/semestre1/VR-24Laboutiquedetissusetceque levisiteurregarde/VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde/boutique-de-tissus/boutique-de-tissus.jenga"
+
+Configuration: Debug
+Target:        Windows x86_64
+Toolchain:     clang-mingw
+
+Build Order (1 projects):
+  1. laPiece [CONSOLE_APP]
+
+
+╔══════════════════════════════════════════════════════════════════════════════════════════════╗
+║  Project: laPiece                                                         Kind: CONSOLE_APP  ║
+╚══════════════════════════════════════════════════════════════════════════════════════════════╝
+
+ℹ Found 1 source file(s)
+✓   [1/1] Compiled with warnings: main.cpp
+╔══════════════════════════════════════════════════════════════════════════════════════════════╗
+║                                      Warning: main.cpp                                       ║
+╠══════════════════════════════════════════════════════════════════════════════════════════════╣
+║ D:\cours\niveau 4\semestre1\VR-24Laboutiquedetissusetceque                                   ║
+║ levisiteurregarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tiss ║
+║ us\laPiece\src\main.cpp:744:22: warning: 'ambientIntensity' is deprecated: champ jamais lu   ║
+║ par le moteur -- utiliser NkRender3D::SetIBLStrength() [-Wdeprecated-declarations]           ║
+║   744 |                 sctx.ambientIntensity = 0.15f;                                       ║
+║       |                      ^                                                               ║
+║ D:\cours\niveau 4\semestre1\VR-24Laboutiquedetissusetceque                                   ║
+║ levisiteurregarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tiss ║
+║ us\NKRenderer\include/NKRenderer/Core/NkSceneContext.h:72:7: note: 'ambientIntensity' has    ║
+║ been explicitly marked deprecated here                                                       ║
+║ 72 |                                 [[deprecated("champ jamais lu par le moteur -- utiliser ║
+║ "                                                                                            ║
+║       |                                   ^                                                  ║
+║ D:\cours\niveau 4\semestre1\VR-24Laboutiquedetissusetceque                                   ║
+║ levisiteurregarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tiss ║
+║ us\laPiece\src\main.cpp:901:13: warning: ignoring return value of function declared with     ║
+║ 'nodiscard' attribute [-Wunused-result]                                                      ║
+║   901 |             frameLimiter.Reset();                                                    ║
+║       |             ^~~~~~~~~~~~~~~~~~                                                       ║
+║ 2 warnings generated.                                                                        ║
+╚══════════════════════════════════════════════════════════════════════════════════════════════╝
+ℹ Linking...
+✓ Built: Build\Bin\Debug-Windows\laPiece\laPiece.exe
+
+┌──────────────────────────────────────────────────────────────────────────────────────────────┐
+│  ✓ Build Successful                                                            Time: 14.84s  │
+│ Warnings: 2                                                                                  │
+└──────────────────────────────────────────────────────────────────────────────────────────────┘
+✗ laPiece: postbuild command failed (exit 4): xcopy /E /I /Y /Q "D:/cours/niveau 4/semestre1/VR-24Laboutiquedetissusetceque levisiteurregarde/VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde/boutique-de-tissus/NKRenderer/Resources/NKRenderer/Shaders" "D:\cours\niveau 4\semestre1\VR-24Laboutiquedetissusetceque levisiteurregarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus/Build/Bin/Debug-Windows/laPiece/Resources/NKRenderer/Shaders"
+
+════════════════════════════════════════════════════════════════════════════════
+                                BUILD COMPLETED                                 
+════════════════════════════════════════════════════════════════════════════════
+Projects Built:  1/1
+Warnings:       2
+Time:           16.31s
+Status:         ✓ SUCCESS
+════════════════════════════════════════════════════════════════════════════════
+

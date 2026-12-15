@@ -1,0 +1,82 @@
+[2026-12-10 17:12:44.658] [INF] [default] [: in ] -> [nkcode] instance : aucune fenetre n'ecoute pour ? D:/cours/niveau 4/semestre1/VR-24  La boutique de tissus et ce que le visiteur regarde/VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde/boutique-de-tissus ? : une nouvelle fenetre s'ouvre
+[2026-12-10 17:12:44.705] [INF] [default] [NkFontEmbedded.cpp:20479 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 26px
+
+[2026-12-10 17:12:44.716] [INF] [default] [NkFontAtlas.cpp:790 in Build] -> [NkFontAtlas] Build():1381 glyphes rasterises, atlas 2048x2048, 2840 points non nuls
+
+[2026-12-10 17:12:44.724] [INF] [default] [NkFontEmbedded.cpp:20479 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 21px
+
+[2026-12-10 17:12:44.742] [INF] [default] [NkFontAtlas.cpp:790 in Build] -> [NkFontAtlas] Build():1381 glyphes rasterises, atlas 2048x2048, 2073 points non nuls
+
+[2026-12-10 17:12:44.753] [INF] [default] [NkFontEmbedded.cpp:20479 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 16px
+
+[2026-12-10 17:12:44.761] [INF] [default] [NkFontAtlas.cpp:790 in Build] -> [NkFontAtlas] Build():1381 glyphes rasterises, atlas 1024x1024, 1321 points non nuls
+
+[2026-12-10 17:12:44.778] [INF] [default] [NkAppFonts.h:25 in NkLoadFallbackFonts] -> [NKCode] polices de repli : C:/Users/TCHONFI/AppData/Local/Programs/NKCode/data/fonts/
+
+[2026-12-10 17:12:44.811] [WRN] [default] [NkContextFactory.cpp:46 in Create] -> [NkContextFactory][DBG] Create begin api=DirectX 11
+[2026-12-10 17:12:44.811] [INF] [default] [NkGpuPolicy.cpp:114 in ApplyPreContext] -> [NkGpuPolicy] api=DirectX 11 pref=Default vendor=Any adapterIndex=-1
+[2026-12-10 17:12:44.811] [WRN] [default] [NkContextFactory.cpp:95 in Create] -> [NkContextFactory][DBG] Context allocated ptr=0x1f96874bd88
+[2026-12-10 17:12:44.811] [WRN] [default] [NkContextFactory.cpp:97 in Create] -> [NkContextFactory][DBG] Initialize begin
+[2026-12-10 17:12:45.368] [INF] [default] [NkDX11Context.cpp:208 in CreateDeviceAndSwapchain] -> [NkDX11] D3D11CreateDevice OK with 11_1+ (chosen FL=0xB000)
+
+[2026-12-10 17:12:45.368] [INF] [default] [NkDX11Context.cpp:249 in CreateDeviceAndSwapchain] -> [NkDX11] Using adapter #0 "NVIDIA GeForce 840M" vendor=0x10DE device=0x1341
+
+[2026-12-10 17:12:45.381] [INF] [default] [NkDX11Context.cpp:276 in CreateDeviceAndSwapchain] -> [NkDX11] Device+Swapchain OK (feature level B000, VRAM 2010 MB)
+
+[2026-12-10 17:12:45.384] [INF] [default] [NkDX11Context.cpp:144 in Initialize] -> [NkDX11] Ready a?" DirectX 11 | VRAM 2010 MB
+
+[2026-12-10 17:12:45.384] [WRN] [default] [NkContextFactory.cpp:103 in Create] -> [NkContextFactory][DBG] Initialize success
+[2026-12-10 17:12:45.384] [INF] [default] [NkContextFactory.cpp:105 in Create] -> [NkContextFactory] Context created: DirectX 11
+
+[2026-12-10 17:12:45.384] [INF] [default] [NkRenderer2DFactory.cpp:39 in Create] -> [NkRenderer2DFactory] Creating 2D renderer for API: DirectX 11
+[2026-12-10 17:12:45.396] [INF] [default] [NkDX11Renderer2D.cpp:317 in Initialize] -> [NkDX11-2D] Initialized
+[2026-12-10 17:12:45.396] [INF] [default] [NkRenderer2DFactory.cpp:102 in Create] -> [NkRenderer2DFactory] 2D renderer created: DirectX 11
+[2026-12-10 17:12:45.411] [INF] [default] [NkFontEmbedded.cpp:20479 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 16px
+
+[2026-12-10 17:12:45.422] [INF] [default] [NkFontEmbedded.cpp:20479 in AddToAtlas] -> [NkFontEmbedded] Police 'DejaVuSansMono' chargee : 16px
+
+[2026-12-10 17:12:45.501] [INF] [default] [NkFontAtlas.cpp:293 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/TCHONFI/AppData/Local/Programs/NKCode/data/fonts/NotoSans-Regular.ttf(569208o)
+
+[2026-12-10 17:12:45.588] [INF] [default] [NkFontAtlas.cpp:790 in Build] -> [NkFontAtlas] Build():3535 glyphes rasterises, atlas 1024x1024, 1363 points non nuls
+
+[2026-12-10 17:12:45.634] [INF] [default] [NkFontEmbedded.cpp:20479 in AddToAtlas] -> [NkFontEmbedded] Police 'DejaVuSansMono' chargee : 15px
+
+[2026-12-10 17:12:45.674] [INF] [default] [NkFontAtlas.cpp:790 in Build] -> [NkFontAtlas] Build():2045 glyphes rasterises, atlas 1024x1024, 742 points non nuls
+
+[2026-12-10 17:12:45.720] [INF] [default] [NkFontEmbedded.cpp:20479 in AddToAtlas] -> [NkFontEmbedded] Police 'DejaVuSansMono' chargee : 15px
+
+[2026-12-10 17:12:45.762] [INF] [default] [NkFontAtlas.cpp:790 in Build] -> [NkFontAtlas] Build():2045 glyphes rasterises, atlas 1024x1024, 742 points non nuls
+
+[2026-12-10 17:12:45.787] [INF] [default] [: in ] -> [nkcode] dossier de l'executable : C:/Users/TCHONFI/AppData/Local/Programs/NKCode
+[2026-12-10 17:12:45.787] [INF] [default] [: in ] -> [nkcode] emplacement : C:\Users\TCHONFI\AppData\Local\NKCode\emplacement.cfg (deja a jour)
+[2026-12-10 17:12:45.787] [INF] [default] [: in ] -> [nkcode] Jenga EMBARQUE actif (aucun Python systeme requis)
+[2026-12-10 17:12:45.829] [INF] [default] [: in ] -> [nkcode] constructions : Jenga embarque, dans NKCode (aucun Python a installer)
+[2026-12-10 17:12:47.162] [INF] [default] [NkAppIcons.h:238 in NkChargerJeuIcones] -> [NKCode] textures (logo, icones) : C:/Users/TCHONFI/AppData/Local/Programs/NKCode/data/textures/
+
+[2026-12-10 17:12:47.768] [INF] [default] [NkAppIcons.h:252 in NkChargerJeuIcones] -> [NKCode] jeu d'icones ? actuel ? (Actuel) catalogue : C:/Users/TCHONFI/AppData/Local/Programs/NKCode/data/textures/icon/
+
+[2026-12-10 17:12:47.768] [INF] [default] [NkAppIcons.h:252 in NkChargerJeuIcones] -> [NKCode] jeu d'icones ? pastilles ? (Pastilles) integre : C:/Users/TCHONFI/AppData/Local/Programs/NKCode/data/extensions/pastilles/
+
+[2026-12-10 17:12:47.768] [INF] [default] [NkAppIcons.h:252 in NkChargerJeuIcones] -> [NKCode] jeu d'icones ? trait ? (Trait) catalogue : C:/Users/TCHONFI/AppData/Local/Programs/NKCode/data/extensions/trait/
+
+[2026-12-10 17:12:48.546] [INF] [default] [: in ] -> [nkcode] instance : j'ecoute pour ? D:/cours/niveau 4/semestre1/VR-24  La boutique de tissus et ce que le visiteur regarde/VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde/boutique-de-tissus ? sur \\.\pipe\NKCode-abe851ffa52208f5-dbb06b3997882822 (pid 9188)
+[2026-12-10 17:12:48.805] [INF] [default] [NkFontEmbedded.cpp:20479 in AddToAtlas] -> [NkFontEmbedded] Police 'DejaVuSansMono' chargee : 15px
+
+[2026-12-10 17:12:48.860] [INF] [default] [NkFontAtlas.cpp:790 in Build] -> [NkFontAtlas] Build():2045 glyphes rasterises, atlas 1024x1024, 742 points non nuls
+
+[2026-12-10 17:12:49.352] [INF] [default] [: in ] -> [hover] (membre inconnu) NkCamera3DData::nearPlane
+[2026-12-10 17:12:49.460] [INF] [default] [: in ] -> [hover] 'nearPlane' L122:C11 -> NkCamera3DData::nearPlane
+[2026-12-10 17:12:51.244] [INF] [default] [: in ] -> [jenga-embed] NKCode est lance sans console : flux standard absents a la creation de l'interpreteur : stdout stderr stdin
+[2026-12-10 17:12:51.244] [INF] [default] [: in ] -> [jenga] info (embarque) : 31 ligne(s), 1 projet(s), 8 chaine(s) de compilation
+[2026-12-10 17:12:51.976] [INF] [default] [: in ] -> [ac] index projet PRET: 3709 types, 119270 membres, 9716 fonctions
+[2026-12-10 17:12:58.708] [INF] [default] [: in ] -> [lsp] compile_commands.json : 1 entree(s)
+[2026-12-10 17:12:58.748] [INF] [default] [: in ] -> [lsp] clangd lance, initialize envoye (C:/Users/TCHONFI/AppData/Local/Programs/NKCode/tools/compilers/llvm-mingw/bin/clangd.exe)
+[2026-12-10 17:12:58.958] [INF] [default] [: in ] -> [lsp] clangd PRET (initialise)
+[2026-12-10 17:13:09.318] [INF] [default] [NkEditorShell.cpp:273 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2016.57 ms : porte(s) A(appModal) ; popupDepth 0 ; sources ouvertes : deroulant de la barre
+[2026-12-10 17:13:14.037] [INF] [default] [: in ] -> [lsp] 2 diagnostic(s) <- D:\cours\niveau 4\semestre1\VR-24  La boutique de tissus et ce que le visiteur regarde\VR-24-La-boutique-de-tissus-et-ce-que-le-visiteur-regarde\boutique-de-tissus\laPiece\src\main.cpp
+[2026-12-10 17:40:07.333] [INF] [default] [NkEditorShell.cpp:228 in NkGelBilanSession] -> [gel] NKCode - IDE (Jenga) : 0 episode(s) signale(s) ; pire masquage continu de la session 510 image(s) (11643.6 ms), porte(s) A(appModal)
+[2026-12-10 17:40:07.334] [INF] [default] [NkEditorShell.cpp:1384 in Run] -> [entree] NKCode - IDE (Jenga) : 0 transition(s) de bouton arrivee(s) entre deux images et rendue(s) a l'image suivante (aucune perdue)
+[2026-12-10 17:40:07.334] [INF] [default] [NkEditorShell.cpp:1391 in Run] -> [repos] NKCode - IDE (Jenga) : 11685 image(s) a pleine cadence, 13421 image(s) de repos en 1638.91 s
+[2026-12-10 17:40:07.407] [INF] [default] [NkDX11Renderer2D.cpp:520 in Shutdown] -> [NkDX11-2D] Shutdown
+[2026-12-10 17:40:07.466] [INF] [default] [NkDX11Context.cpp:415 in Shutdown] -> [NkDX11] Shutdown OK
+
